@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#results">Skip to results</a>
+  <a class="skip" href="#status">Skip to results</a>
 
   <header class="wrap">
     <div class="titlerow">
@@ -148,8 +148,9 @@
         </fieldset>
       </div>
       <p class="hint">"Yes" means the owner's site or a review says so. It is not verified by call. Numbers show how many places each option would give.</p>
+      <button type="button" class="btn primary showbtn" id="show">Show places</button>
     </form>
-    <div class="status">
+    <div class="status" id="status" tabindex="-1">
       <p id="live" role="status" aria-live="polite">Loading…</p>
       <button type="button" class="link" id="reset" hidden>Clear all</button>
     </div>

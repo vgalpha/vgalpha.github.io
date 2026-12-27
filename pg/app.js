@@ -200,6 +200,7 @@
     $("scount").textContent = stars.size;
     $("clear").disabled = !dirty;
     $("reset").hidden = !dirty;
+    $("show").textContent = "Show " + list.length + (list.length === 1 ? " place" : " places");
     renderCounts(s);
     renderChips();
   }
@@ -219,6 +220,10 @@
     form.querySelector('input[name="' + b.dataset.name + '"][value=""]').checked = true;
     render();
     ($("chips").querySelector(".chip") || $("fhead")).focus();
+  });
+  $("show").addEventListener("click", function () {
+    $("status").scrollIntoView();
+    $("status").focus({ preventScroll: true });
   });
   $("filterbtn").addEventListener("click", function () {
     form.scrollIntoView();

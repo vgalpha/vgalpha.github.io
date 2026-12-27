@@ -147,3 +147,6 @@ legend { padding:0; margin-bottom:4px; font-size:.85rem; font-weight:700; }
 .opt input:focus-visible + span { outline:3px solid var(--link); outline-offset:2px; }
 .opt.zero input:not(:checked) + span { border-style:dashed; color:var(--muted); }
 .hint { margin:10px 0 0; font-size:.8rem; color:var(--muted); }
+.status { scroll-margin-top:130px; }
+.showbtn { display:none; }
+@media (max-width:759px) { .showbtn { display:flex; width:100%; position:sticky; bottom:8px; z-index:5; margin-top:12px; box-shadow:0 4px 14px rgba(0,0,0,.35); } }
