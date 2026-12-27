@@ -118,7 +118,7 @@
     add(contact, link(p.mapUrl, "Map", null, "Map of " + p.name), webLink(p));
     function cell(x) { return typeof x === "string" ? el("td", null, x) : add(el("td"), x); }
     return add(tr, cell(starButton(p)), name,
-      cell((p.walkMinutes == null ? "" : p.walkMinutes + " min · ") + p.walkKm + " km"),
+      cell(add(el("span", "nw"), el("span", null, p.walkMinutes == null ? "" : p.walkMinutes + " min · "), el("span", null, p.walkKm + " km"))),
       cell(rentText(p)), cell(p.rating.toFixed(1) + " (" + p.reviews + ")"),
       cell(tag("single", p.singleRoom.status)), cell(tag("wash", p.washroom.status)),
       cell(tag("noise", p.noise)), cell(tag("gym", p.gym)), contact);
@@ -154,6 +154,24 @@
     return ["gym", "single", "wash", "walk", "rent", "rating"].filter(function (n) { return f[n].value; }).length + (f.quiet.checked ? 1 : 0);
   }
 
+  function renderChips() {
+    var box = $("chips"), f = form.elements;
+    box.textContent = "";
+    function chip(name, text) {
+      var b = el("button", "chip", text + " ✕");
+      b.type = "button";
+      b.dataset.name = name;
+      b.setAttribute("aria-label", "Remove filter: " + text);
+      add(box, add(el("li"), b));
+    }
+    ["gym", "single", "wash", "walk", "rent", "rating"].forEach(function (n) {
+      var s = f[n];
+      if (s.value) chip(n, s.closest("label").firstChild.textContent.trim() + ": " + s.options[s.selectedIndex].text);
+    });
+    if (f.quiet.checked) chip("quiet", "Quieter only");
+    box.hidden = !box.children.length;
+  }
+
   function render() {
     var list = pgs.filter(matches).sort(SORT[sort.value]);
     var cards = $("cards"), rows = $("rows");
@@ -169,9 +187,18 @@
     $("fcount").textContent = n;
     $("fcount").hidden = !n;
     $("scount").textContent = stars.size;
+    renderChips();
     $("reset").hidden = !(n || q.value || shortOnly || sort.value !== "rank" || !f.unkrent.checked || !f.unkwalk.checked);
   }
 
+  $("chips").addEventListener("click", function (e) {
+    var b = e.target.closest(".chip");
+    if (!b) return;
+    var field = form.elements[b.dataset.name];
+    if (field.type === "checkbox") field.checked = false; else field.value = "";
+    render();
+    ($("chips").querySelector(".chip") || $("filterbtn")).focus();
+  });
   $("filterbtn").addEventListener("click", function () {
     form.hidden = !form.hidden;
     this.setAttribute("aria-expanded", String(!form.hidden));

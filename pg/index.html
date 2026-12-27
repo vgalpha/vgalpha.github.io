@@ -113,7 +113,7 @@
       </form>
 
       <div class="bar controls">
-        <label class="sort">Sort
+        <label class="sort"><span class="sortlabel">Sort</span>
           <select id="sort">
             <option value="rank">Best fit</option>
             <option value="walk">Shortest walk</option>
@@ -125,7 +125,7 @@
           <button type="button" data-view="cards" aria-pressed="true">Cards</button>
           <button type="button" data-view="table" aria-pressed="false">Table</button>
         </div>
-        <button type="button" class="btn small" id="shortonly" aria-pressed="false">★ Shortlist <span id="scount">0</span></button>
+        <button type="button" class="btn small" id="shortonly" aria-pressed="false">★ <span class="shortlabel">Shortlist</span> <span id="scount">0</span></button>
       </div>
     </div>
   </div>
@@ -135,6 +135,7 @@
       <p id="live" role="status" aria-live="polite">Loading…</p>
       <button type="button" class="link" id="reset" hidden>Reset all</button>
     </div>
+    <ul id="chips" class="chips" aria-label="Active filters"></ul>
     <noscript><p class="empty">This page needs JavaScript to show the list.</p></noscript>
     <ul id="cards" class="cards"></ul>
     <div id="tablewrap" class="tablewrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways" hidden>
