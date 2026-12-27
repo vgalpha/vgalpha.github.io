@@ -1,0 +1,1220 @@
+{
+ "checked": "2026-12-27",
+ "pgs": [
+  {
+   "rank": 1,
+   "placeId": "ChIJTX95GIYVrjsREiZaTO3vwtY",
+   "name": "Little Home Ladies PG",
+   "phones": [
+    "094489 35415"
+   ],
+   "singleRoom": {
+    "status": "yes",
+    "source": "review",
+    "note": "One review, 3 months old"
+   },
+   "washroom": {
+    "status": "yes",
+    "note": "With the single room (one review)"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 1st Main Road 66 m; construction site 187 m away",
+   "gym": "nearby",
+   "gymNote": "Nearby only (review, 4 years old)",
+   "walkMinutes": 9,
+   "walkKm": 0.7,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.9,
+   "reviews": 32,
+   "reviewsChecked": true,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Little%20Home%20Ladies%20PG&query_place_id=ChIJTX95GIYVrjsREiZaTO3vwtY",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 2,
+   "placeId": "ChIJVQd4PKIVrjsRlWrQIuuUIBQ",
+   "name": "NEXT Level PG for Girls, Amber",
+   "phones": [
+    "099029 60114"
+   ],
+   "singleRoom": {
+    "status": "yes",
+    "source": "owner",
+    "note": null
+   },
+   "washroom": {
+    "status": "yes",
+    "note": "Owner says, single room included"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 1st Main Road 46 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 10,
+   "walkKm": 0.7,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": 24000,
+   "rentMax": 24000,
+   "rentNote": "Owner's website",
+   "rating": 4.8,
+   "reviews": 57,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention food: ask for a sample meal."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=NEXT%20Level%20PG%20for%20Girls%2C%20Amber&query_place_id=ChIJVQd4PKIVrjsRlWrQIuuUIBQ",
+   "websiteUrl": "https://www.nextlevelpg.in/amber.html",
+   "websiteType": "own"
+  },
+  {
+   "rank": 3,
+   "placeId": "ChIJq9uFXq8VrjsRfuKyz5Mdhew",
+   "name": "RB SIESTA WORKING WOMENS PG",
+   "phones": [
+    "097417 46798",
+    "89041 97249"
+   ],
+   "singleRoom": {
+    "status": "yes",
+    "source": "owner",
+    "note": null
+   },
+   "washroom": {
+    "status": "yes",
+    "note": "Owner says, single room included"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 80 Feet Road 85 m",
+   "gym": "no",
+   "gymNote": "No equipment (one review, 4 years old)",
+   "walkMinutes": 7,
+   "walkKm": 0.5,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": 27000,
+   "rentMax": 29000,
+   "rentNote": "Owner's website",
+   "rating": 3.9,
+   "reviews": 69,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing.",
+    "Some reviews mention water supply: ask about backup and hot water timings.",
+    "Some reviews mention food: ask for a sample meal.",
+    "The website says \"co-living\": confirm it is women-only."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=RB%20SIESTA%20WORKING%20WOMENS%20PG&query_place_id=ChIJq9uFXq8VrjsRfuKyz5Mdhew",
+   "websiteUrl": "https://sites.google.com/view/rbcolive/home",
+   "websiteType": "own"
+  },
+  {
+   "rank": 4,
+   "placeId": "ChIJtU3gP6QVrjsRBDzOgtxusEw",
+   "name": "SLV Elite Ladies PG",
+   "phones": [
+    "089712 40164"
+   ],
+   "singleRoom": {
+    "status": "yes",
+    "source": "review+listing",
+    "note": "Reviews about 1 year old, plus a listing site"
+   },
+   "washroom": {
+    "status": "yes",
+    "note": "With private room (one review, 1 year old)"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: unnamed tertiary road 47 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 39,
+   "walkKm": 2.7,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": 21000,
+   "rentMax": 21000,
+   "rentNote": "Listing site",
+   "rating": 4.9,
+   "reviews": 120,
+   "reviewsChecked": true,
+   "cautions": [
+    "A review mentions an extra charge: ask for the full list of charges.",
+    "Ask about the curfew (11 pm mentioned) and the road out front."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=SLV%20Elite%20Ladies%20PG&query_place_id=ChIJtU3gP6QVrjsRBDzOgtxusEw",
+   "websiteUrl": "https://homelikepg.com/bengaluru/hsr-layout-sector-7/slv-elite-ladies-pg/8c0f18ef81211574874049",
+   "websiteType": "listing"
+  },
+  {
+   "rank": 5,
+   "placeId": "ChIJH-TT2vIVrjsRmUByFBpeL2c",
+   "name": "NEXTDOOR47",
+   "phones": [
+    "070135 98034"
+   ],
+   "singleRoom": {
+    "status": "yes",
+    "source": "owner",
+    "note": null
+   },
+   "washroom": {
+    "status": "yes",
+    "note": "Owner says"
+   },
+   "noise": "unknown",
+   "noiseNote": null,
+   "gym": "yes",
+   "gymNote": "Owner says",
+   "walkMinutes": null,
+   "walkKm": 1.9,
+   "walkNote": "Distance from OpenStreetMap; walk time not checked",
+   "withinThreeKm": true,
+   "rentMin": 28000,
+   "rentMax": 28000,
+   "rentNote": "Owner's website",
+   "rating": 4.5,
+   "reviews": 94,
+   "reviewsChecked": false,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=NEXTDOOR47%20PG%20for%20Ladies&query_place_id=ChIJH-TT2vIVrjsRmUByFBpeL2c",
+   "websiteUrl": "https://nextdoorlivinn.com/singleproperty/next-door-47",
+   "websiteType": "own"
+  },
+  {
+   "rank": 6,
+   "placeId": "ChIJI_rjxj0VrjsR7SulQtiY4rU",
+   "name": "GMB Comforts",
+   "phones": [
+    "099024 09285"
+   ],
+   "singleRoom": {
+    "status": "yes",
+    "source": "owner",
+    "note": null
+   },
+   "washroom": {
+    "status": "yes",
+    "note": "Owner says"
+   },
+   "noise": "unknown",
+   "noiseNote": null,
+   "gym": "yes",
+   "gymNote": "Owner says",
+   "walkMinutes": null,
+   "walkKm": 2.7,
+   "walkNote": "Distance from OpenStreetMap; walk time not checked",
+   "withinThreeKm": true,
+   "rentMin": 25000,
+   "rentMax": 25000,
+   "rentNote": "Owner's website",
+   "rating": 4.5,
+   "reviews": 34,
+   "reviewsChecked": false,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gmb%20Comforts%20PG%20-%20Ladies%20PG%20and%20Luxury%20PG%2C%20Best%20PG%20in%20BTM%20Layout&query_place_id=ChIJI_rjxj0VrjsR7SulQtiY4rU",
+   "websiteUrl": "http://www.gmbcomforts.com/",
+   "websiteType": "own"
+  },
+  {
+   "rank": 7,
+   "placeId": "ChIJLdvHenQVrjsRanLepevFyyE",
+   "name": "Sivani Golden Nest",
+   "phones": [
+    "083100 05125"
+   ],
+   "singleRoom": {
+    "status": "yes",
+    "source": "owner",
+    "note": null
+   },
+   "washroom": {
+    "status": "yes",
+    "note": "Owner says"
+   },
+   "noise": "unknown",
+   "noiseNote": null,
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": null,
+   "walkKm": 3.0,
+   "walkNote": "Distance from OpenStreetMap; walk time not checked",
+   "withinThreeKm": true,
+   "rentMin": 21199,
+   "rentMax": 24199,
+   "rentNote": "Owner's website",
+   "rating": 4.1,
+   "reviews": 154,
+   "reviewsChecked": false,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sivani%20Golden%20Nest%20PG%20for%20Ladies&query_place_id=ChIJLdvHenQVrjsRanLepevFyyE",
+   "websiteUrl": "https://sivaniliving.com/goldennest",
+   "websiteType": "own"
+  },
+  {
+   "rank": 8,
+   "placeId": "ChIJ6ZmTFbIVrjsRsCK3yzzfYNo",
+   "name": "Universe Luxury PG for Ladies",
+   "phones": [
+    "093809 79147"
+   ],
+   "singleRoom": {
+    "status": "listed",
+    "source": "listing+review",
+    "note": null
+   },
+   "washroom": {
+    "status": "partial",
+    "note": "Listed for the building, not tied to the single room"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 6th Cross Road 38 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 26,
+   "walkKm": 1.9,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.8,
+   "reviews": 172,
+   "reviewsChecked": true,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Universe%20Luxury%20PG%20for%20Ladies&query_place_id=ChIJ6ZmTFbIVrjsRsCK3yzzfYNo",
+   "websiteUrl": "https://www.payingguestinbengaluru.com/Paying-Guest-%28PGs%29/Universe-Luxury-PG-in-Koramangala-For-Ladies-Bangalore.html",
+   "websiteType": "listing"
+  },
+  {
+   "rank": 9,
+   "placeId": "ChIJpWii5TEVrjsRV2E38EtMqGI",
+   "name": "RB Elizabeth PG for Women",
+   "phones": [
+    "099458 00198"
+   ],
+   "singleRoom": {
+    "status": "yes",
+    "source": "owner",
+    "note": null
+   },
+   "washroom": {
+    "status": "partial",
+    "note": "Some rooms (one review, 6 years old)"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: Inner Ring Road 114 m; one review mentions noise",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 16,
+   "walkKm": 1.1,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.2,
+   "reviews": 247,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing.",
+    "Some reviews mention noise: visit in the evening and check the room.",
+    "Some reviews mention leaks: check walls and ceiling."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=RB%20Elizabeth%20PG%20for%20Women&query_place_id=ChIJpWii5TEVrjsRV2E38EtMqGI",
+   "websiteUrl": "https://rb-elizabeth-pg.grexa.site/",
+   "websiteType": "own"
+  },
+  {
+   "rank": 10,
+   "placeId": "ChIJozAW-I8VrjsR773gPKkpzZ0",
+   "name": "Swarnakarshana Bhairava PG for Ladies",
+   "phones": [
+    "097423 48629"
+   ],
+   "singleRoom": {
+    "status": "listed",
+    "source": "listing",
+    "note": null
+   },
+   "washroom": {
+    "status": "partial",
+    "note": "Listed for the building, not tied to the single room"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 6th Cross Road 90 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 24,
+   "walkKm": 1.7,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.8,
+   "reviews": 118,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing.",
+    "Some reviews mention cleanliness or pests: ask to see the room, bathroom and kitchen."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Swarnakarshana%20Bhairava%20PG%20for%20Ladies&query_place_id=ChIJozAW-I8VrjsR773gPKkpzZ0",
+   "websiteUrl": "https://www.payingguestinbengaluru.com/Swarnakarshana-Girls-PG-in-Bangalore-Koramangala.html",
+   "websiteType": "listing"
+  },
+  {
+   "rank": 11,
+   "placeId": "ChIJbe3ikOkVrjsR3AQC5slHF5g",
+   "name": "M.R Homes PG For Ladies",
+   "phones": [
+    "098444 66250"
+   ],
+   "singleRoom": {
+    "status": "listed",
+    "source": "listing",
+    "note": null
+   },
+   "washroom": {
+    "status": "partial",
+    "note": "Listed for the building or some rooms"
+   },
+   "noise": "moderate",
+   "noiseNote": "Nearest main road: Inner Ring Road 77 m",
+   "gym": "yes",
+   "gymNote": "16 reviews mention it",
+   "walkMinutes": 23,
+   "walkKm": 1.6,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.5,
+   "reviews": 223,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=M.R%20Homes%20PG%20For%20Ladies&query_place_id=ChIJbe3ikOkVrjsR3AQC5slHF5g",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 12,
+   "placeId": "ChIJw9ALGhMVrjsRdR8rSwyF7aQ",
+   "name": "ELITE HOMES PG FOR LADIES",
+   "phones": [
+    "098800 49994"
+   ],
+   "singleRoom": {
+    "status": "listed",
+    "source": "listing",
+    "note": null
+   },
+   "washroom": {
+    "status": "partial",
+    "note": "Listed for the building, not tied to the single room"
+   },
+   "noise": "noisy",
+   "noiseNote": "Nearest main road: Inner Ring Road 14 m",
+   "gym": "yes",
+   "gymNote": "8 reviews mention it",
+   "walkMinutes": 19,
+   "walkKm": 1.4,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 5.0,
+   "reviews": 86,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=ELITE%20HOMES%20PG%20FOR%20LADIES&query_place_id=ChIJw9ALGhMVrjsRdR8rSwyF7aQ",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 13,
+   "placeId": "ChIJx1OWU2YVrjsRqRY4RfyDzSo",
+   "name": "URBAN NEST Ladies PG",
+   "phones": [
+    "078927 11169"
+   ],
+   "singleRoom": {
+    "status": "listed",
+    "source": "listing",
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: Mahayogi Vemana Road 114 m",
+   "gym": "yes",
+   "gymNote": "Reviews, 3 months old",
+   "walkMinutes": 18,
+   "walkKm": 1.3,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.7,
+   "reviews": 135,
+   "reviewsChecked": true,
+   "cautions": [
+    "Ask what happens to the advance if you leave early."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=URBAN%20NEST%20Ladies%20PG&query_place_id=ChIJx1OWU2YVrjsRqRY4RfyDzSo",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 14,
+   "placeId": "ChIJLYoLfF0VrjsRcBl6thVH14U",
+   "name": "New Sri Sai Luxurious PG for Ladies",
+   "phones": [
+    "078291 75177"
+   ],
+   "singleRoom": {
+    "status": "listed",
+    "source": "listing+review",
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 7th Cross Road 148 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 9,
+   "walkKm": 0.65,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": 16000,
+   "rentMax": 16000,
+   "rentNote": "Listing site",
+   "rating": 4.4,
+   "reviews": 59,
+   "reviewsChecked": true,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=New%20Sri%20Sai%20Luxurious%20PG%20for%20Ladies&query_place_id=ChIJLYoLfF0VrjsRcBl6thVH14U",
+   "websiteUrl": "https://homelikepg.com/bengaluru/koramangala-4th-block/new-sri-sai-luxurious-pg-for-ladies/288af36e927a",
+   "websiteType": "listing"
+  },
+  {
+   "rank": 15,
+   "placeId": "ChIJJTLP9wIVrjsRYaO6zAgHaag",
+   "name": "GRACE Ladies Paying Guest / BTM / Madiwala",
+   "phones": [
+    "094803 79803"
+   ],
+   "singleRoom": {
+    "status": "weak",
+    "source": "chain site",
+    "note": "Chain website, not specific to this house"
+   },
+   "washroom": {
+    "status": "partial",
+    "note": "All rooms, claimed by the chain website"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: Maruthi Nagar Main Road 116 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 40,
+   "walkKm": 2.8,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": 18000,
+   "rentMax": null,
+   "rentNote": "Starting price across the chain",
+   "rating": 4.8,
+   "reviews": 134,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention cleanliness or pests: ask to see the room, bathroom and kitchen."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=GRACE%20Ladies%20Paying%20Guest%20%7C%20BTM%20/%20Madiwala&query_place_id=ChIJJTLP9wIVrjsRYaO6zAgHaag",
+   "websiteUrl": "http://coastalcomfortspg.com/",
+   "websiteType": "own"
+  },
+  {
+   "rank": 16,
+   "placeId": "ChIJK75rDq8VrjsRqlbYxPeSj0Q",
+   "name": "SS LADIES PG",
+   "phones": [],
+   "singleRoom": {
+    "status": "weak",
+    "source": "review",
+    "note": "One review, 4 years old"
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 1st Main Road 48 m; construction site 95 m away",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 5,
+   "walkKm": 0.35,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.2,
+   "reviews": 184,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing.",
+    "Some reviews mention cleanliness or pests: ask to see the room, bathroom and kitchen.",
+    "Some reviews mention water supply: ask about backup and hot water timings."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=SS%20LADIES%20PG&query_place_id=ChIJK75rDq8VrjsRqlbYxPeSj0Q",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 17,
+   "placeId": "ChIJG83X6AcVrjsRowkoVlK8Uzg",
+   "name": "The Bliss PG for Ladies",
+   "phones": [
+    "083416 67503"
+   ],
+   "singleRoom": {
+    "status": "weak",
+    "source": "listing",
+    "note": "A 2022 listing"
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "moderate",
+   "noiseNote": "Nearest main road: 80 Feet Road 65 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 12,
+   "walkKm": 0.9,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": 18500,
+   "rentMax": 18500,
+   "rentNote": "From a 2022 listing; out of date",
+   "rating": 4.8,
+   "reviews": 96,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention food: ask for a sample meal."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Bliss%20PG%20for%20Ladies&query_place_id=ChIJG83X6AcVrjsRowkoVlK8Uzg",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 18,
+   "placeId": "ChIJ7VWMS9MVrjsRWZH5nfS9Rvg",
+   "name": "Felicity luxurious pg for Ladies",
+   "phones": [
+    "097399 99858"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: Ejipura Main Road 56 m",
+   "gym": "yes",
+   "gymNote": "One review, 2 years old",
+   "walkMinutes": 22,
+   "walkKm": 1.6,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.9,
+   "reviews": 78,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention cleanliness or pests: ask to see the room, bathroom and kitchen.",
+    "Ask about plumbing and power supply."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Felicity%20luxurious%20pg%20for%20Ladies&query_place_id=ChIJ7VWMS9MVrjsRWZH5nfS9Rvg",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 19,
+   "placeId": "ChIJV30lpPYVrjsReFrhNnZ5T-o",
+   "name": "Asha Luxery Ladies Pg",
+   "phones": [
+    "097407 52623"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 14th Main Road 124 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 20,
+   "walkKm": 1.4,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.6,
+   "reviews": 45,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention food: ask for a sample meal."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Asha%20Luxery%20Ladies%20Pg&query_place_id=ChIJV30lpPYVrjsReFrhNnZ5T-o",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 20,
+   "placeId": "ChIJPU-Ctg4VrjsRpRCmemsXURg",
+   "name": "Madhava pg for ladies",
+   "phones": [
+    "099481 17525"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 18th Main Road 88 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 30,
+   "walkKm": 2.2,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.7,
+   "reviews": 124,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention food: ask for a sample meal.",
+    "Ask about power backup."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Madhava%20pg%20for%20ladies&query_place_id=ChIJPU-Ctg4VrjsRpRCmemsXURg",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 21,
+   "placeId": "ChIJjVddYIYVrjsRx-17f8GeZF4",
+   "name": "Sri Triveni luxury pg for ladies",
+   "phones": [
+    "096321 38889"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 80 Feet Road 139 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 13,
+   "walkKm": 1.0,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.0,
+   "reviews": 73,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sri%20Triveni%20luxury%20pg%20for%20ladies&query_place_id=ChIJjVddYIYVrjsRx-17f8GeZF4",
+   "websiteUrl": "http://stayyo.co.in/",
+   "websiteType": "listing"
+  },
+  {
+   "rank": 22,
+   "placeId": "ChIJc_lsw1sUrjsRosH_r24a1Pk",
+   "name": "Kc's paying guests For Ladies(PG)",
+   "phones": [
+    "095351 04939"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: Mahayogi Vemana Road 106 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 19,
+   "walkKm": 1.4,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.1,
+   "reviews": 54,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kc%27s%20paying%20guests%20For%20Ladies%28PG%29&query_place_id=ChIJc_lsw1sUrjsRosH_r24a1Pk",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 23,
+   "placeId": "ChIJu8XL1-AVrjsRtp72CujO5Vg",
+   "name": "Urban Nest AURA PG for Ladies",
+   "phones": [
+    "078927 11169"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "moderate",
+   "noiseNote": "Nearest main road: 8th Main Road 51 m",
+   "gym": "yes",
+   "gymNote": "One review, 4 months old",
+   "walkMinutes": 19,
+   "walkKm": 1.4,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.8,
+   "reviews": 32,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Urban%20Nest%20AURA%20PG%20for%20Ladies&query_place_id=ChIJu8XL1-AVrjsRtp72CujO5Vg",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 24,
+   "placeId": "ChIJzUry6QEVrjsR-7b1a54Nl6Q",
+   "name": "VINAYAKA SRI SAI PG FOR LADIES",
+   "phones": [
+    "080884 52948"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "moderate",
+   "noiseNote": "Nearest main road: 80 Feet Road 67 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 29,
+   "walkKm": 2.1,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.8,
+   "reviews": 105,
+   "reviewsChecked": true,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=VINAYAKA%20SRI%20SAI%20PG%20FOR%20LADIES&query_place_id=ChIJzUry6QEVrjsR-7b1a54Nl6Q",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 25,
+   "placeId": "ChIJTZXYV-0VrjsRM-YE4IelePc",
+   "name": "SNS LUXURY PG FOR LADIES",
+   "phones": [],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "moderate",
+   "noiseNote": "Nearest main road: 80 Feet Road 69 m; one review mentions noise",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 33,
+   "walkKm": 2.4,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.8,
+   "reviews": 145,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention noise: visit in the evening and check the room.",
+    "Some reviews mention cleanliness or pests: ask to see the room, bathroom and kitchen."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=SNS%20LUXURY%20PG%20FOR%20LADIES&query_place_id=ChIJTZXYV-0VrjsRM-YE4IelePc",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 26,
+   "placeId": "ChIJRaOnXgAVrjsRLyyZn74GVzA",
+   "name": "Ashwini Ladies PG",
+   "phones": [
+    "063602 13696"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "moderate",
+   "noiseNote": "Nearest main road: 1st Main Road 19 m; construction site 125 m away",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 5,
+   "walkKm": 0.3,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.8,
+   "reviews": 34,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing.",
+    "Some reviews mention food: ask for a sample meal."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ashwini%20Ladies%20PG&query_place_id=ChIJRaOnXgAVrjsRLyyZn74GVzA",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 27,
+   "placeId": "ChIJ0-zviq8VrjsRf7WqAAaH0HI",
+   "name": "Cherry -Ladies PG",
+   "phones": [
+    "076769 86938"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "noisy",
+   "noiseNote": "Nearest main road: Mahayogi Vemana Road 45 m; construction site 119 m away",
+   "gym": "yes",
+   "gymNote": "Mentioned in reviews; check it works",
+   "walkMinutes": 20,
+   "walkKm": 1.4,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.4,
+   "reviews": 87,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention cleanliness or pests: ask to see the room, bathroom and kitchen.",
+    "Some reviews mention deposit or advance refunds: get the terms in writing.",
+    "Ask whether the gym equipment works."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cherry%20-Ladies%20PG&query_place_id=ChIJ0-zviq8VrjsRf7WqAAaH0HI",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 28,
+   "placeId": "ChIJq1ckbXwVrjsRUVJv_bD22RU",
+   "name": "Nandini Homes PG for ladies",
+   "phones": [],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "noisy",
+   "noiseNote": "Nearest main road: Inner Ring Road 33 m",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 19,
+   "walkKm": 1.3,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 5.0,
+   "reviews": 40,
+   "reviewsChecked": true,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nandini%20Homes%20PG%20for%20ladies&query_place_id=ChIJq1ckbXwVrjsRUVJv_bD22RU",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 29,
+   "placeId": "ChIJV21WSwAVrjsROFEeCqNAqBc",
+   "name": "VARSHINI PG FOR LADIES",
+   "phones": [
+    "087903 10679"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "noisy",
+   "noiseNote": "Nearest main road: Inner Ring Road 24 m",
+   "gym": "nearby",
+   "gymNote": "Next door (one review)",
+   "walkMinutes": 22,
+   "walkKm": 1.6,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.7,
+   "reviews": 38,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention food: ask for a sample meal.",
+    "Some reviews mention cleanliness or pests: ask to see the room, bathroom and kitchen."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=VARSHINI%20PG%20FOR%20LADIES&query_place_id=ChIJV21WSwAVrjsROFEeCqNAqBc",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 30,
+   "placeId": "ChIJiYFdSQAVrjsRSE-RPo4iaEU",
+   "name": "Drushya Luxury PG for Ladies",
+   "phones": [
+    "070937 11645"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "noisy",
+   "noiseNote": "Nearest main road: unnamed tertiary road 42 m; construction site 6 m away",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 26,
+   "walkKm": 1.9,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.9,
+   "reviews": 32,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention cleanliness or pests: ask to see the room, bathroom and kitchen.",
+    "Some reviews mention water supply: ask about backup and hot water timings."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Drushya%20Luxury%20PG%20for%20Ladies&query_place_id=ChIJiYFdSQAVrjsRSE-RPo4iaEU",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 31,
+   "placeId": "ChIJ18CtrMgVrjsRtFHSjyijouI",
+   "name": "SAI RK HEIGHTS PG FOR LADIES",
+   "phones": [
+    "099009 93523"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "no",
+    "note": "Shared per floor (one review, 3 years old)"
+   },
+   "noise": "quieter",
+   "noiseNote": "Nearest main road: 1st Main Road 145 m; construction site 187 m away",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 12,
+   "walkKm": 0.9,
+   "walkNote": null,
+   "withinThreeKm": true,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.8,
+   "reviews": 41,
+   "reviewsChecked": true,
+   "cautions": [
+    "Bathroom is reported as shared: confirm before visiting."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=SAI%20RK%20HEIGHTS%20PG%20FOR%20LADIES&query_place_id=ChIJ18CtrMgVrjsRtFHSjyijouI",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 32,
+   "placeId": "ChIJE-xHGZcVrjsRPl6_AFvRmUQ",
+   "name": "SREE KAR PG FOR LADIES",
+   "phones": [
+    "077994 24143"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "partial",
+    "note": "Individual washrooms (one review, 1 month old); not tied to a single room"
+   },
+   "noise": "moderate",
+   "noiseNote": "Nearest main road: 27th Main Road 39 m; construction site 129 m away",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 55,
+   "walkKm": 3.9,
+   "walkNote": null,
+   "withinThreeKm": false,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.9,
+   "reviews": 70,
+   "reviewsChecked": true,
+   "cautions": [],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=SREE%20KAR%20PG%20FOR%20LADIES&query_place_id=ChIJE-xHGZcVrjsRPl6_AFvRmUQ",
+   "websiteUrl": null,
+   "websiteType": "none"
+  },
+  {
+   "rank": 33,
+   "placeId": "ChIJZ42uHioVrjsRzFQpVq6wJGo",
+   "name": "Sri Maruthi delux pg for ladies",
+   "phones": [
+    "095385 27438"
+   ],
+   "singleRoom": {
+    "status": "unknown",
+    "source": null,
+    "note": null
+   },
+   "washroom": {
+    "status": "unknown",
+    "note": null
+   },
+   "noise": "moderate",
+   "noiseNote": "Nearest main road: unnamed tertiary road 49 m; one review mentions noise",
+   "gym": "unknown",
+   "gymNote": null,
+   "walkMinutes": 46,
+   "walkKm": 3.3,
+   "walkNote": null,
+   "withinThreeKm": false,
+   "rentMin": null,
+   "rentMax": null,
+   "rentNote": null,
+   "rating": 4.7,
+   "reviews": 116,
+   "reviewsChecked": true,
+   "cautions": [
+    "Some reviews mention deposit or advance refunds: get the terms in writing."
+   ],
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sri%20Maruthi%20delux%20pg%20for%20ladies&query_place_id=ChIJZ42uHioVrjsRzFQpVq6wJGo",
+   "websiteUrl": null,
+   "websiteType": "none"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Women's PG comparison</title>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236e40c9'/%3E%3Cpath d='M20 52 50 26l30 26v28H58V62H42v18H20z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+
+  <header class="wrap">
+    <div class="titlerow">
+      <div>
+        <h1>Women's PG comparison</h1>
+        <p class="sub">33 places, walk from office</p>
+      </div>
+      <button type="button" id="theme" class="btn small">Theme</button>
+    </div>
+
+    <div class="notice" role="note">
+      <p><strong>Not verified by call or visit.</strong> Checked <time datetime="2026-12-27">27 Dec 2026</time>. Noise is a map estimate. Sources are owner sites, listing sites and Google Maps reviews.</p>
+    </div>
+
+    <details class="info">
+      <summary>Ask every PG before paying</summary>
+      <ul>
+        <li>Is a single room free for your dates, and is the washroom inside it?</li>
+        <li>Deposit, refund, notice period and all extra charges, in writing.</li>
+        <li>Who can enter rooms, and when? Are visitors allowed in common areas?</li>
+        <li>Room locks, lockers, CCTV and night security.</li>
+        <li>Curfew, food timings, water and power backup.</li>
+      </ul>
+    </details>
+
+    <details class="info">
+      <summary>How "best fit" is ordered</summary>
+      <p>Places within 3 km first. Then single room, attached washroom, quieter location and gym. Ties go to places with no deposit notes, then the shorter walk. Rent is not used.</p>
+      <p>"Unknown" means no source said either way. It does not mean "no".</p>
+    </details>
+  </header>
+
+  <div class="toolbar">
+    <div class="wrap">
+      <div class="bar">
+        <label class="search">
+          <span class="vh">Search by name</span>
+          <input type="search" id="q" placeholder="Search by name" autocomplete="off">
+        </label>
+        <button type="button" class="btn" id="filterbtn" aria-expanded="false" aria-controls="filters">Filters <span id="fcount" class="count" hidden></span></button>
+      </div>
+
+      <form id="filters" class="filters" hidden>
+        <label>Gym
+          <select name="gym">
+            <option value="">Any</option>
+            <option value="yes">In the building</option>
+            <option value="near">In building or nearby</option>
+          </select>
+        </label>
+        <label>Single room
+          <select name="single">
+            <option value="">Any</option>
+            <option value="yes">Yes (owner or review)</option>
+            <option value="listed">Yes or listed</option>
+            <option value="weak">Include weak evidence</option>
+          </select>
+        </label>
+        <label>Attached washroom
+          <select name="wash">
+            <option value="">Any</option>
+            <option value="yes">Yes</option>
+            <option value="partial">Yes or partial</option>
+          </select>
+        </label>
+        <label>Max walk
+          <select name="walk">
+            <option value="">Any</option>
+            <option value="10">10 min</option>
+            <option value="15">15 min</option>
+            <option value="20">20 min</option>
+            <option value="30">30 min</option>
+            <option value="45">45 min</option>
+          </select>
+        </label>
+        <label>Max rent per month
+          <select name="rent">
+            <option value="">Any</option>
+            <option value="18000">₹18,000</option>
+            <option value="20000">₹20,000</option>
+            <option value="25000">₹25,000</option>
+            <option value="30000">₹30,000</option>
+          </select>
+        </label>
+        <label>Min rating
+          <select name="rating">
+            <option value="">Any</option>
+            <option value="4">4.0+</option>
+            <option value="4.5">4.5+</option>
+            <option value="4.8">4.8+</option>
+          </select>
+        </label>
+        <div class="checks">
+          <label class="check"><input type="checkbox" name="quiet"> Quieter location only</label>
+          <label class="check"><input type="checkbox" name="unkwalk" checked> Include unknown walk time</label>
+          <label class="check"><input type="checkbox" name="unkrent" checked> Include unknown rent</label>
+        </div>
+      </form>
+
+      <div class="bar controls">
+        <label class="sort">Sort
+          <select id="sort">
+            <option value="rank">Best fit</option>
+            <option value="walk">Shortest walk</option>
+            <option value="rating">Highest rating</option>
+            <option value="rent">Lowest rent</option>
+          </select>
+        </label>
+        <div class="seg" role="group" aria-label="View">
+          <button type="button" data-view="cards" aria-pressed="true">Cards</button>
+          <button type="button" data-view="table" aria-pressed="false">Table</button>
+        </div>
+        <button type="button" class="btn small" id="shortonly" aria-pressed="false">★ Shortlist <span id="scount">0</span></button>
+      </div>
+    </div>
+  </div>
+
+  <main id="results" class="wrap" tabindex="-1">
+    <div class="status">
+      <p id="live" role="status" aria-live="polite">Loading…</p>
+      <button type="button" class="link" id="reset" hidden>Reset all</button>
+    </div>
+    <noscript><p class="empty">This page needs JavaScript to show the list.</p></noscript>
+    <ul id="cards" class="cards"></ul>
+    <div id="tablewrap" class="tablewrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways" hidden>
+      <table>
+        <thead><tr>
+          <th scope="col"><span class="vh">Shortlist</span>★</th>
+          <th scope="col">PG</th>
+          <th scope="col">Walk</th>
+          <th scope="col">Rent</th>
+          <th scope="col">Rating</th>
+          <th scope="col">Single</th>
+          <th scope="col">Washroom</th>
+          <th scope="col">Noise</th>
+          <th scope="col">Gym</th>
+          <th scope="col">Contact</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p id="empty" class="empty" hidden>No places match. Loosen a filter or reset.</p>
+  </main>
+
+  <footer class="wrap">
+    <p>Details may be wrong or out of date. Review-based points are unverified; confirm directly with each PG. Your shortlist is saved only in this browser.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
