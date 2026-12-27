@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#status">Skip to results</a>
+  <a class="skip" href="#results">Skip to results</a>
 
   <header class="wrap">
     <div class="titlerow">
@@ -52,8 +52,65 @@
           <span class="vh">Search by name</span>
           <input type="search" id="q" placeholder="Search by name" autocomplete="off">
         </label>
-        <button type="button" class="btn" id="filterbtn">Filters <span id="fcount" class="count" hidden></span></button>
+        <button type="button" class="btn" id="filterbtn" aria-expanded="false" aria-controls="filters">Filters <span id="fcount" class="count" hidden></span></button>
       </div>
+
+      <form id="filters" class="filters" hidden>
+        <label>Gym
+          <select name="gym">
+            <option value="">Any</option>
+            <option value="yes">In the building</option>
+            <option value="near">In building or nearby</option>
+          </select>
+        </label>
+        <label>Single room
+          <select name="single">
+            <option value="">Any</option>
+            <option value="yes">Yes (owner or review)</option>
+            <option value="listed">Yes or listed</option>
+            <option value="weak">Include weak evidence</option>
+          </select>
+        </label>
+        <label>Attached washroom
+          <select name="wash">
+            <option value="">Any</option>
+            <option value="yes">Yes</option>
+            <option value="partial">Yes or partial</option>
+          </select>
+        </label>
+        <label>Max walk
+          <select name="walk">
+            <option value="">Any</option>
+            <option value="10">10 min</option>
+            <option value="15">15 min</option>
+            <option value="20">20 min</option>
+            <option value="30">30 min</option>
+            <option value="45">45 min</option>
+          </select>
+        </label>
+        <label>Max rent per month
+          <select name="rent">
+            <option value="">Any</option>
+            <option value="18000">₹18,000</option>
+            <option value="20000">₹20,000</option>
+            <option value="25000">₹25,000</option>
+            <option value="30000">₹30,000</option>
+          </select>
+        </label>
+        <label>Min rating
+          <select name="rating">
+            <option value="">Any</option>
+            <option value="4">4.0+</option>
+            <option value="4.5">4.5+</option>
+            <option value="4.8">4.8+</option>
+          </select>
+        </label>
+        <div class="checks">
+          <label class="check"><input type="checkbox" name="quiet"> Quieter location only</label>
+          <label class="check"><input type="checkbox" name="unkwalk"> Include unknown walk time</label>
+          <label class="check"><input type="checkbox" name="unkrent"> Include unknown rent</label>
+        </div>
+      </form>
 
       <div class="bar controls">
         <label class="sort"><span class="sortlabel">Sort</span>
@@ -74,85 +131,9 @@
   </div>
 
   <main id="results" class="wrap" tabindex="-1">
-    <form id="filters" class="filters" aria-labelledby="fhead">
-      <div class="fhead">
-        <h2 id="fhead" tabindex="-1">Filters</h2>
-        <button type="button" class="btn small" id="clear" disabled>Clear filters</button>
-      </div>
-      <div class="groups">
-        <fieldset>
-          <legend>Single room</legend>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="single" value="" checked><span>Any <b></b></span></label>
-            <label class="opt"><input type="radio" name="single" value="yes"><span>Yes <b></b></span></label>
-            <label class="opt"><input type="radio" name="single" value="maybe"><span>Listed or weak <b></b></span></label>
-            <label class="opt"><input type="radio" name="single" value="unknown"><span>Unknown <b></b></span></label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Attached washroom</legend>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="wash" value="" checked><span>Any <b></b></span></label>
-            <label class="opt"><input type="radio" name="wash" value="yes"><span>Yes <b></b></span></label>
-            <label class="opt"><input type="radio" name="wash" value="partial"><span>Partial <b></b></span></label>
-            <label class="opt"><input type="radio" name="wash" value="nou"><span>No or unknown <b></b></span></label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Gym</legend>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="gym" value="" checked><span>Any <b></b></span></label>
-            <label class="opt"><input type="radio" name="gym" value="yes"><span>Yes <b></b></span></label>
-            <label class="opt"><input type="radio" name="gym" value="nearby"><span>Nearby <b></b></span></label>
-            <label class="opt"><input type="radio" name="gym" value="nou"><span>No or not found <b></b></span></label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Noise (map estimate)</legend>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="noise" value="" checked><span>Any <b></b></span></label>
-            <label class="opt"><input type="radio" name="noise" value="quieter"><span>Quieter <b></b></span></label>
-            <label class="opt"><input type="radio" name="noise" value="moderate"><span>Moderate <b></b></span></label>
-            <label class="opt"><input type="radio" name="noise" value="noisy"><span>Noisy <b></b></span></label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Max walk</legend>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="walk" value="" checked><span>Any <b></b></span></label>
-            <label class="opt"><input type="radio" name="walk" value="10"><span>10 min <b></b></span></label>
-            <label class="opt"><input type="radio" name="walk" value="15"><span>15 min <b></b></span></label>
-            <label class="opt"><input type="radio" name="walk" value="20"><span>20 min <b></b></span></label>
-            <label class="opt"><input type="radio" name="walk" value="30"><span>30 min <b></b></span></label>
-          </div>
-          <label class="check"><input type="checkbox" name="unkwalk"> Include unknown walk time</label>
-        </fieldset>
-        <fieldset>
-          <legend>Max rent per month</legend>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="rent" value="" checked><span>Any <b></b></span></label>
-            <label class="opt"><input type="radio" name="rent" value="20000"><span>₹20k <b></b></span></label>
-            <label class="opt"><input type="radio" name="rent" value="25000"><span>₹25k <b></b></span></label>
-            <label class="opt"><input type="radio" name="rent" value="30000"><span>₹30k <b></b></span></label>
-          </div>
-          <label class="check"><input type="checkbox" name="unkrent"> Include unknown rent</label>
-        </fieldset>
-        <fieldset>
-          <legend>Min rating</legend>
-          <div class="opts">
-            <label class="opt"><input type="radio" name="rating" value="" checked><span>Any <b></b></span></label>
-            <label class="opt"><input type="radio" name="rating" value="4"><span>4.0+ <b></b></span></label>
-            <label class="opt"><input type="radio" name="rating" value="4.5"><span>4.5+ <b></b></span></label>
-            <label class="opt"><input type="radio" name="rating" value="4.8"><span>4.8+ <b></b></span></label>
-          </div>
-        </fieldset>
-      </div>
-      <p class="hint">"Yes" means the owner's site or a review says so. It is not verified by call. Numbers show how many places each option would give.</p>
-      <button type="button" class="btn primary showbtn" id="show">Show places</button>
-    </form>
-    <div class="status" id="status" tabindex="-1">
+    <div class="status">
       <p id="live" role="status" aria-live="polite">Loading…</p>
-      <button type="button" class="link" id="reset" hidden>Clear all</button>
+      <button type="button" class="link" id="reset" hidden>Reset all</button>
     </div>
     <ul id="chips" class="chips" aria-label="Active filters"></ul>
     <noscript><p class="empty">This page needs JavaScript to show the list.</p></noscript>
@@ -174,10 +155,7 @@
         <tbody id="rows"></tbody>
       </table>
     </div>
-    <div id="empty" class="empty" hidden>
-      <p id="emptytext"></p>
-      <button type="button" class="btn primary" id="emptyclear">Clear all</button>
-    </div>
+    <p id="empty" class="empty" hidden>No places match. Loosen a filter or reset.</p>
   </main>
 
   <footer class="wrap">

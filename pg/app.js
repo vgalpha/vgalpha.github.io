@@ -124,26 +124,21 @@
       cell(tag("noise", p.noise)), cell(tag("gym", p.gym)), contact);
   }
 
-  var NAMES = ["single", "wash", "gym", "noise", "walk", "rent", "rating"];
-  var TEST = {
-    single: function (p, v) { var s = p.singleRoom.status; return v === "maybe" ? s === "listed" || s === "weak" : s === v; },
-    wash: function (p, v) { var s = p.washroom.status; return v === "nou" ? s === "no" || s === "unknown" : s === v; },
-    gym: function (p, v) { return v === "nou" ? p.gym === "no" || p.gym === "unknown" : p.gym === v; },
-    noise: function (p, v) { return p.noise === v; },
-    walk: function (p, v, s) { return p.walkMinutes == null ? s.unkwalk : p.walkMinutes <= +v; },
-    rent: function (p, v, s) { return p.rentMin == null ? s.unkrent : p.rentMin <= +v; },
-    rating: function (p, v) { return p.rating >= +v; }
-  };
-  function state() {
-    var f = form.elements, s = { unkwalk: f.unkwalk.checked, unkrent: f.unkrent.checked };
-    NAMES.forEach(function (n) { s[n] = f[n].value; });
-    return s;
-  }
-  function matches(p, s) {
-    var term = q.value.trim().toLowerCase();
+  function matches(p) {
+    var f = form.elements, term = q.value.trim().toLowerCase();
     if (shortOnly && !stars.has(p.placeId)) return false;
     if (term && p.name.toLowerCase().indexOf(term) < 0) return false;
-    return NAMES.every(function (n) { return !s[n] || TEST[n](p, s[n], s); });
+    if (f.gym.value === "yes" && p.gym !== "yes") return false;
+    if (f.gym.value === "near" && p.gym !== "yes" && p.gym !== "nearby") return false;
+    var levels = { yes: ["yes"], listed: ["yes", "listed"], weak: ["yes", "listed", "weak"] };
+    if (f.single.value && levels[f.single.value].indexOf(p.singleRoom.status) < 0) return false;
+    if (f.wash.value === "yes" && p.washroom.status !== "yes") return false;
+    if (f.wash.value === "partial" && p.washroom.status !== "yes" && p.washroom.status !== "partial") return false;
+    if (f.quiet.checked && p.noise !== "quieter") return false;
+    if (f.walk.value && (p.walkMinutes == null ? !f.unkwalk.checked : p.walkMinutes > +f.walk.value)) return false;
+    if (f.rent.value && (p.rentMin == null ? !f.unkrent.checked : p.rentMin > +f.rent.value)) return false;
+    if (f.rating.value && p.rating < +f.rating.value) return false;
+    return true;
   }
 
   var rentKey = function (p) { return p.rentMin == null ? 1e9 : p.rentMin; };
@@ -154,36 +149,31 @@
     rent: function (a, b) { return rentKey(a) - rentKey(b) || a.rank - b.rank; }
   };
 
-  function optionText(input) { return input.nextElementSibling.firstChild.textContent.trim(); }
-  function renderCounts(s) {
-    form.querySelectorAll('input[type="radio"]').forEach(function (input) {
-      var t = Object.assign({}, s);
-      t[input.name] = input.value;
-      var n = pgs.filter(function (p) { return matches(p, t); }).length;
-      input.nextElementSibling.lastElementChild.textContent = n;
-      input.parentNode.classList.toggle("zero", !n);
-    });
+  function activeCount() {
+    var f = form.elements;
+    return ["gym", "single", "wash", "walk", "rent", "rating"].filter(function (n) { return f[n].value; }).length + (f.quiet.checked ? 1 : 0);
   }
+
   function renderChips() {
-    var box = $("chips");
+    var box = $("chips"), f = form.elements;
     box.textContent = "";
-    NAMES.forEach(function (n) {
-      var input = form.querySelector('input[name="' + n + '"]:checked');
-      if (!input || !input.value) return;
-      var text = input.closest("fieldset").firstElementChild.textContent + ": " + optionText(input);
+    function chip(name, text) {
       var b = el("button", "chip", text + " ✕");
       b.type = "button";
-      b.dataset.name = n;
+      b.dataset.name = name;
       b.setAttribute("aria-label", "Remove filter: " + text);
       add(box, add(el("li"), b));
+    }
+    ["gym", "single", "wash", "walk", "rent", "rating"].forEach(function (n) {
+      var s = f[n];
+      if (s.value) chip(n, s.closest("label").firstChild.textContent.trim() + ": " + s.options[s.selectedIndex].text);
     });
+    if (f.quiet.checked) chip("quiet", "Quieter only");
     box.hidden = !box.children.length;
   }
 
   function render() {
-    if (!pgs.length) return;
-    var s = state();
-    var list = pgs.filter(function (p) { return matches(p, s); }).sort(SORT[sort.value]);
+    var list = pgs.filter(matches).sort(SORT[sort.value]);
     var cards = $("cards"), rows = $("rows");
     cards.textContent = "";
     rows.textContent = "";
@@ -191,43 +181,27 @@
     cards.hidden = view !== "cards" || !list.length;
     $("tablewrap").hidden = view !== "table" || !list.length;
     $("empty").hidden = !!list.length;
-    $("emptytext").textContent = shortOnly && !stars.size ? "Your shortlist is empty. Tap a star to add a place." : "No PG matches all of these. Remove a filter or clear them all.";
+    $("empty").textContent = shortOnly && !stars.size ? "Your shortlist is empty. Tap a star to add a place." : "No places match. Loosen a filter or reset.";
     $("live").textContent = "Showing " + list.length + " of " + pgs.length;
-    var n = NAMES.filter(function (k) { return s[k]; }).length;
-    var dirty = !!(n || q.value || shortOnly || s.unkrent || s.unkwalk);
+    var n = activeCount(), f = form.elements;
     $("fcount").textContent = n;
     $("fcount").hidden = !n;
     $("scount").textContent = stars.size;
-    $("clear").disabled = !dirty;
-    $("reset").hidden = !dirty;
-    $("show").textContent = "Show " + list.length + (list.length === 1 ? " place" : " places");
-    renderCounts(s);
     renderChips();
-  }
-
-  function clearAll() {
-    form.reset();
-    q.value = "";
-    shortOnly = false;
-    $("shortonly").setAttribute("aria-pressed", "false");
-    render();
-    $("fhead").focus();
+    $("reset").hidden = !(n || q.value || shortOnly || sort.value !== "rank" || !f.unkrent.checked || !f.unkwalk.checked);
   }
 
   $("chips").addEventListener("click", function (e) {
     var b = e.target.closest(".chip");
     if (!b) return;
-    form.querySelector('input[name="' + b.dataset.name + '"][value=""]').checked = true;
+    var field = form.elements[b.dataset.name];
+    if (field.type === "checkbox") field.checked = false; else field.value = "";
     render();
-    ($("chips").querySelector(".chip") || $("fhead")).focus();
-  });
-  $("show").addEventListener("click", function () {
-    $("status").scrollIntoView();
-    $("status").focus({ preventScroll: true });
+    ($("chips").querySelector(".chip") || $("filterbtn")).focus();
   });
   $("filterbtn").addEventListener("click", function () {
-    form.scrollIntoView();
-    $("fhead").focus({ preventScroll: true });
+    form.hidden = !form.hidden;
+    this.setAttribute("aria-expanded", String(!form.hidden));
   });
   form.addEventListener("change", render);
   form.addEventListener("submit", function (e) { e.preventDefault(); });
@@ -245,7 +219,15 @@
     this.setAttribute("aria-pressed", String(shortOnly));
     render();
   });
-  ["reset", "clear", "emptyclear"].forEach(function (id) { $(id).addEventListener("click", clearAll); });
+  $("reset").addEventListener("click", function () {
+    form.reset();
+    q.value = "";
+    sort.value = "rank";
+    shortOnly = false;
+    $("shortonly").setAttribute("aria-pressed", "false");
+    render();
+    q.focus();
+  });
   $("results").addEventListener("click", function (e) {
     var b = e.target.closest(".star");
     if (!b) return;
